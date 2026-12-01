@@ -1,5 +1,10 @@
 {
-  "done": {},
+  "done": {
+    "p00": true,
+    "p01": true,
+    "p02": true,
+    "p03": true
+  },
   "scores": {},
   "notes": ""
 }
