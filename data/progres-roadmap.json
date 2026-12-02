@@ -27,8 +27,8 @@
     "p10": true,
     "p11": true,
     "p12": true,
-    "p13": true,
-    "p14": true,
+    "p13": false,
+    "p14": false,
     "p16": false,
     "p17": false,
     "p20": false
