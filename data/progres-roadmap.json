@@ -1,9 +1,9 @@
 {
   "done": {
-    "p00": true,
-    "p01": true,
-    "p02": true,
-    "p03": true,
+    "p00": false,
+    "p01": false,
+    "p02": false,
+    "p03": false,
     "p04": false,
     "s2_0": true,
     "s2_1": true,
@@ -23,7 +23,7 @@
     "s3_0": true,
     "s2_2": true,
     "s2_3": true,
-    "p05": true,
+    "p05": false,
     "p10": true,
     "p11": true,
     "p12": true,
