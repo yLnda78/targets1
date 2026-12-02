@@ -29,8 +29,8 @@
     "p12": true,
     "p13": true,
     "p14": true,
-    "p16": true,
-    "p17": true,
+    "p16": false,
+    "p17": false,
     "p20": false
   },
   "scores": {},
